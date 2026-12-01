@@ -2019,7 +2019,7 @@ MODULE_SONOFF_ZBMINIL2:
   stock_manufacturer_id: null
   stock_image_type: null
   firmware_image_type: 45596
-  build: no
+  build: yes
   status: mostly_supported
   info: OTA WIP on BoyaMicro variant
   threads: https://github.com/romasku/tuya-zigbee-switch/pull/232
