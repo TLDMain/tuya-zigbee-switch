@@ -277,6 +277,7 @@ class CustomWindowCoveringCluster(CustomCluster, WindowCovering):
 ``````````````````````````````````````````````````````````````````'''
 
 CONFIGS = [
+    "sonoff;ZBMINIL2-custom;BA0u;LC5i;SA6u;RA5A4;",
     "sonoff;MINI-ZB2GS-L-custom;BA6u;LC5i;SA0d;RD1D0;SA3d;RA5A4;",
 ]
 
